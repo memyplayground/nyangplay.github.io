@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>놀이터</title>
+<meta name="description" content="브라우저에서 바로 해 보는 작은 놀이들">
+<link rel="icon" href="img/favicon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8f4,#1a1210);--card:light-dark(#ffffff,#251a16);--ink:light-dark(#3a2018,#f6ebe5);--soft:light-dark(#8a6a5e,#c9ada2);--line:light-dark(#f2ddd3,#3a2a24);--coral:#ff7a59;--coralD:light-dark(#e0583a,#ff9a7e)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+main{max-width:980px;margin:0 auto;padding:clamp(28px,6vw,64px) clamp(16px,4vw,32px) 48px}
+header h1{margin:0;font-size:clamp(34px,6vw,48px);color:var(--coralD);letter-spacing:-.02em}
+header p{margin:6px 0 32px;color:var(--soft)}
+.app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:clamp(18px,3vw,30px)}
+.top{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.top img{width:72px;height:72px;border-radius:18px}
+.top h2{margin:0;font-size:26px}
+.top span{color:var(--soft);font-size:14px}
+.desc{margin:0 0 18px}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.go a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:24px;background:var(--coral);color:#fff;text-decoration:none;font-weight:600}
+.go a.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.go a:focus-visible{outline:3px solid #6bb7ff;outline-offset:2px}
+small{display:block;color:var(--soft);font-size:13px;line-height:1.5}
+.toys{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;align-content:start}
+.toys figure{margin:0;border-radius:14px;overflow:hidden;background:var(--bg);border:1px solid var(--line)}
+.toys img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.toys figcaption{padding:6px 10px;font-size:14px}
+footer{margin-top:36px;color:var(--soft);font-size:13px;text-align:center}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>놀이터</h1>
+    <p>설치 없이 브라우저에서 바로 해 보는 작은 놀이들이에요.</p>
+  </header>
+
+  <section class="app" aria-labelledby="nyang">
+    <div>
+      <div class="top"><img src="img/nyang-icon.png" alt="" width="72" height="72"><div><h2 id="nyang">냥냥 놀이터</h2><span>고양이와 함께 노는 장난감 7가지</span></div></div>
+      <p class="desc">휴대폰이나 태블릿을 고양이 앞에 두면, 고양이가 화면 속 레이저와 잉어, 나비를 쫓으며 놀아요. 나올 때는 ← 버튼을 1초 동안 꾹 눌러요. 고양이가 실수로 나가지 않게요.</p>
+      <p class="go"><a href="nyang/phone/">폰·태블릿으로 놀기</a><a class="ghost" href="nyang/tv/">TV 화면으로 보기</a></p>
+      <small>화면이 큰 기기에서 전체화면으로 쓰면 좋아요. 고양이 발톱에 화면이 긁힐 수 있으니 보호 필름을 쓰고 곁에서 지켜봐 주세요.<br>TV 화면은 키보드 방향키와 Enter로 움직여요.</small>
+    </div>
+    <div class="toys">
+      <figure><img src="img/toy-laser.webp" alt="" loading="lazy"><figcaption>레이저</figcaption></figure>
+      <figure><img src="img/toy-koi.webp" alt="" loading="lazy"><figcaption>잉어 연못</figcaption></figure>
+      <figure><img src="img/toy-foxtail.webp" alt="" loading="lazy"><figcaption>강아지풀</figcaption></figure>
+      <figure><img src="img/toy-dandelion.webp" alt="" loading="lazy"><figcaption>민들레</figcaption></figure>
+      <figure><img src="img/toy-fireworks.webp" alt="" loading="lazy"><figcaption>불꽃놀이</figcaption></figure>
+      <figure><img src="img/toy-butterfly.webp" alt="" loading="lazy"><figcaption>나비야</figcaption></figure>
+      <figure><img src="img/toy-aquarium.webp" alt="" loading="lazy"><figcaption>수족관</figcaption></figure>
+    </div>
+  </section>
+
+  <footer>© 2026 놀이터</footer>
+</main>
+</body>
+</html>
